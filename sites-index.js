@@ -3,14 +3,20 @@
  * This file is loaded by all satellite sites to display the cross-linking index
  * Update this file to add/remove sites, and all satellite sites will update automatically
  * 
- * Last updated: 2026-12-02T17:34:56.355Z
- * Total sites: 132
+ * Last updated: 2026-12-02T17:36:13.860Z
+ * Total sites: 133
  */
 (function() {
   'use strict';
   
   // Site registry - automatically generated from AI Famous Dashboard
   const sites = [
+    {
+        "title": "AI and the Homogenization of Human Thought",
+        "url": "https://www.stevehargadon.com/2026/12/ai-and-homogenization-of-human-thought.html",
+        "domain": "aihomogenization.com",
+        "description": "AI and the Homogenization of Human Thought"
+    },
     {
         "title": "AI and the Provenance Problem",
         "url": "https://www.stevehargadon.com/2026/12/ai-and-provenance-problem.html",
