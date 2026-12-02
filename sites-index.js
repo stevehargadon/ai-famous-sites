@@ -3,14 +3,20 @@
  * This file is loaded by all satellite sites to display the cross-linking index
  * Update this file to add/remove sites, and all satellite sites will update automatically
  * 
- * Last updated: 2026-12-02T17:33:55.032Z
- * Total sites: 131
+ * Last updated: 2026-12-02T17:34:46.452Z
+ * Total sites: 132
  */
 (function() {
   'use strict';
   
   // Site registry - automatically generated from AI Famous Dashboard
   const sites = [
+    {
+        "title": "AI and the Provenance Problem",
+        "url": "https://www.stevehargadon.com/2026/12/ai-and-provenance-problem.html",
+        "domain": "provenanceproblem.com",
+        "description": "AI and the Provenance Problem"
+    },
     {
         "title": "Success in Mathematics Does Not Put Us on the Path to Generally Truthful Large Language Models",
         "url": "https://www.stevehargadon.com/2026/11/success-in-mathematics-does-not-put-us.html",
