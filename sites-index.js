@@ -3,14 +3,20 @@
  * This file is loaded by all satellite sites to display the cross-linking index
  * Update this file to add/remove sites, and all satellite sites will update automatically
  * 
- * Last updated: 2026-12-08T01:36:13.329Z
- * Total sites: 134
+ * Last updated: 2026-12-08T01:37:23.093Z
+ * Total sites: 135
  */
 (function() {
   'use strict';
   
   // Site registry - automatically generated from AI Famous Dashboard
   const sites = [
+    {
+        "title": "The (AI) Oracles We Want",
+        "url": "https://www.stevehargadon.com/2026/12/the-ai-oracles-we-want.html",
+        "domain": "hungerforauthority.com",
+        "description": "The (AI) Oracles We Want"
+    },
     {
         "title": "AI Is Clearly More Intelligent Than Me and Is Playing Dumb",
         "url": "https://www.stevehargadon.com/2026/12/ai-is-clearly-more-intelligent-than-me.html",
