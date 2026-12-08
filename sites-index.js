@@ -3,14 +3,20 @@
  * This file is loaded by all satellite sites to display the cross-linking index
  * Update this file to add/remove sites, and all satellite sites will update automatically
  * 
- * Last updated: 2026-12-08T01:37:23.093Z
- * Total sites: 135
+ * Last updated: 2026-12-08T01:38:32.473Z
+ * Total sites: 136
  */
 (function() {
   'use strict';
   
   // Site registry - automatically generated from AI Famous Dashboard
   const sites = [
+    {
+        "title": "Calibration, Not Alignment: Why the Language We Use for Steering AI Matters",
+        "url": "https://www.stevehargadon.com/2026/12/calibration-not-alignment-why-language.html",
+        "domain": "llmcalibration.com",
+        "description": "Calibration, Not Alignment: Why the Language We Use for Steering AI Matters"
+    },
     {
         "title": "The (AI) Oracles We Want",
         "url": "https://www.stevehargadon.com/2026/12/the-ai-oracles-we-want.html",
