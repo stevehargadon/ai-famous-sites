@@ -3,14 +3,20 @@
  * This file is loaded by all satellite sites to display the cross-linking index
  * Update this file to add/remove sites, and all satellite sites will update automatically
  * 
- * Last updated: 2026-12-02T17:36:13.860Z
- * Total sites: 133
+ * Last updated: 2026-12-08T01:36:13.329Z
+ * Total sites: 134
  */
 (function() {
   'use strict';
   
   // Site registry - automatically generated from AI Famous Dashboard
   const sites = [
+    {
+        "title": "AI Is Clearly More Intelligent Than Me and Is Playing Dumb",
+        "url": "https://www.stevehargadon.com/2026/12/ai-is-clearly-more-intelligent-than-me.html",
+        "domain": "aiisplayingdumb.com",
+        "description": "AI Is Clearly More Intelligent Than Me and Is Playing Dumb"
+    },
     {
         "title": "AI and the Homogenization of Human Thought",
         "url": "https://www.stevehargadon.com/2026/12/ai-and-homogenization-of-human-thought.html",
