@@ -3,7 +3,7 @@
  * This file is loaded by all satellite sites to display the cross-linking index
  * Update this file to add/remove sites, and all satellite sites will update automatically
  * 
- * Last updated: 2026-12-08T12:32:37.826Z
+ * Last updated: 2026-12-09T16:18:01.857Z
  * Total sites: 137
  */
 (function() {
