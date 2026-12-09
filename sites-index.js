@@ -3,14 +3,20 @@
  * This file is loaded by all satellite sites to display the cross-linking index
  * Update this file to add/remove sites, and all satellite sites will update automatically
  * 
- * Last updated: 2026-12-09T16:18:01.857Z
- * Total sites: 137
+ * Last updated: 2026-12-09T18:03:46.581Z
+ * Total sites: 138
  */
 (function() {
   'use strict';
   
   // Site registry - automatically generated from AI Famous Dashboard
   const sites = [
+    {
+        "title": "Cognitive Sharpening - Dialectical Inquiry with AI",
+        "url": "https://www.stevehargadon.com/2026/12/cognitive-sharpening-dialectical.html",
+        "domain": "dialecticaltinquirywithai.com",
+        "description": "Cognitive Sharpening - Dialectical Inquiry with AI"
+    },
     {
         "title": "Obscured Predation and Programmed Blindness",
         "url": "https://www.stevehargadon.com/2026/12/obscured-predation-and-programmed.html",
