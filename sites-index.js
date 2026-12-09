@@ -3,8 +3,8 @@
  * This file is loaded by all satellite sites to display the cross-linking index
  * Update this file to add/remove sites, and all satellite sites will update automatically
  * 
- * Last updated: 2026-12-09T18:32:27.026Z
- * Total sites: 138
+ * Last updated: 2026-12-09T18:35:19.404Z
+ * Total sites: 139
  */
 (function() {
   'use strict';
@@ -736,6 +736,12 @@
         "url": "https://www.stevehargadon.com/2025/03/ai-and-paradox-of-education-generative.html",
         "domain": "paradoxofeducation.com",
         "description": "AI and the Paradox of Education: Generative Teaching, Agentic Learning, and Education's Singularity"
+    },
+    {
+        "title": "How to Read a Book (and More) with AI: A Personal Learning Revolution",
+        "url": "https://www.stevehargadon.com/2025/04/how-to-read-book-and-more-with-ai.html",
+        "domain": "howtoreadabook.com",
+        "description": "How to Read a Book (and More) with AI: A Personal Learning Revolution"
     },
     {
         "title": "AI and the Calculator Effect",
