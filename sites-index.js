@@ -3,7 +3,7 @@
  * This file is loaded by all satellite sites to display the cross-linking index
  * Update this file to add/remove sites, and all satellite sites will update automatically
  * 
- * Last updated: 2026-12-09T18:03:46.581Z
+ * Last updated: 2026-12-09T18:32:27.026Z
  * Total sites: 138
  */
 (function() {
@@ -11,6 +11,12 @@
   
   // Site registry - automatically generated from AI Famous Dashboard
   const sites = [
+    {
+        "title": "The Wikipedia Illusion and What It Tells Us About AI",
+        "url": "https://www.stevehargadon.com/2026/12/the-wikipedia-illusion-and-what-it.html",
+        "domain": "illusionoftruth.org",
+        "description": "The Wikipedia Illusion and What It Tells Us About AI"
+    },
     {
         "title": "Cognitive Sharpening - Dialectical Inquiry with AI",
         "url": "https://www.stevehargadon.com/2026/12/cognitive-sharpening-dialectical.html",
@@ -730,12 +736,6 @@
         "url": "https://www.stevehargadon.com/2025/03/ai-and-paradox-of-education-generative.html",
         "domain": "paradoxofeducation.com",
         "description": "AI and the Paradox of Education: Generative Teaching, Agentic Learning, and Education's Singularity"
-    },
-    {
-        "title": "How to Read a Book (and More) With AI",
-        "url": "https://www.library20.com/ai-recordings/webinar-how-to-read-a-book-and-more-with-ai",
-        "domain": "howtoreadabook.com",
-        "description": "How to Read a Book (and More) With AI"
     },
     {
         "title": "AI and the Calculator Effect",
