@@ -3,14 +3,20 @@
  * This file is loaded by all satellite sites to display the cross-linking index
  * Update this file to add/remove sites, and all satellite sites will update automatically
  * 
- * Last updated: 2026-12-11T18:05:14.077Z
- * Total sites: 139
+ * Last updated: 2026-12-11T18:10:11.216Z
+ * Total sites: 140
  */
 (function() {
   'use strict';
   
   // Site registry - automatically generated from AI Famous Dashboard
   const sites = [
+    {
+        "title": "The AI Reference Librarian",
+        "url": "https://www.stevehargadon.com/2026/12/the-ai-reference-librarian.html",
+        "domain": "aireferencelibrarian.com",
+        "description": "The AI Reference Librarian"
+    },
     {
         "title": "The Wikipedia Illusion and What It Tells Us About AI",
         "url": "https://www.stevehargadon.com/2026/12/the-wikipedia-illusion-and-what-it.html",
