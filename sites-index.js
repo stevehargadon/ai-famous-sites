@@ -3,14 +3,20 @@
  * This file is loaded by all satellite sites to display the cross-linking index
  * Update this file to add/remove sites, and all satellite sites will update automatically
  * 
- * Last updated: 2026-12-11T18:10:11.216Z
- * Total sites: 140
+ * Last updated: 2026-12-11T19:06:07.149Z
+ * Total sites: 141
  */
 (function() {
   'use strict';
   
   // Site registry - automatically generated from AI Famous Dashboard
   const sites = [
+    {
+        "title": "Inside Out Versus Outside In: Generative Teaching in the Age of AI",
+        "url": "https://www.stevehargadon.com/2026/12/inside-out-versus-outside-in-generative.html",
+        "domain": "insideouteducation.org",
+        "description": "Inside Out Versus Outside In: Generative Teaching in the Age of AI"
+    },
     {
         "title": "The AI Reference Librarian",
         "url": "https://www.stevehargadon.com/2026/12/the-ai-reference-librarian.html",
