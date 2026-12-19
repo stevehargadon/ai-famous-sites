@@ -3,14 +3,20 @@
  * This file is loaded by all satellite sites to display the cross-linking index
  * Update this file to add/remove sites, and all satellite sites will update automatically
  * 
- * Last updated: 2026-12-19T20:02:06.040Z
- * Total sites: 146
+ * Last updated: 2026-12-19T20:04:00.902Z
+ * Total sites: 147
  */
 (function() {
   'use strict';
   
   // Site registry - automatically generated from AI Famous Dashboard
   const sites = [
+    {
+        "title": "AI’s Human Speed Limit: Why We Won’t Change Fast Enough",
+        "url": "https://www.stevehargadon.com/2026/12/ais-human-speed-limit-why-we-wont.html",
+        "domain": "humanspeedlimit.com",
+        "description": "AI’s Human Speed Limit: Why We Won’t Change Fast Enough"
+    },
     {
         "title": "Tobacco, Food, and AI",
         "url": "https://www.stevehargadon.com/2026/12/tobacco-food-and-ai.html",
