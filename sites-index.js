@@ -3,14 +3,20 @@
  * This file is loaded by all satellite sites to display the cross-linking index
  * Update this file to add/remove sites, and all satellite sites will update automatically
  * 
- * Last updated: 2026-12-19T20:00:31.636Z
- * Total sites: 145
+ * Last updated: 2026-12-19T20:02:06.040Z
+ * Total sites: 146
  */
 (function() {
   'use strict';
   
   // Site registry - automatically generated from AI Famous Dashboard
   const sites = [
+    {
+        "title": "Tobacco, Food, and AI",
+        "url": "https://www.stevehargadon.com/2026/12/tobacco-food-and-ai.html",
+        "domain": "tobaccofoodai.com",
+        "description": "Tobacco, Food, and AI"
+    },
     {
         "title": "AI Breakthroughs That Are Likely (and the Ones That Aren't)",
         "url": "https://www.stevehargadon.com/2026/12/ai-breakthroughs-that-are-likely-and.html",
