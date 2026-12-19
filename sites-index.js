@@ -3,14 +3,20 @@
  * This file is loaded by all satellite sites to display the cross-linking index
  * Update this file to add/remove sites, and all satellite sites will update automatically
  * 
- * Last updated: 2026-12-19T19:55:15.682Z
- * Total sites: 143
+ * Last updated: 2026-12-19T19:58:20.936Z
+ * Total sites: 144
  */
 (function() {
   'use strict';
   
   // Site registry - automatically generated from AI Famous Dashboard
   const sites = [
+    {
+        "title": "When the Mirror Gets a Face: Nora, Emergent Language, and Mass-Customized Persuasion",
+        "url": "https://www.stevehargadon.com/2026/12/when-mirror-gets-face-nora-emergent.html",
+        "domain": "masscustomizedpersuasion.com",
+        "description": "When the Mirror Gets a Face: Nora, Emergent Language, and Mass-Customized Persuasion"
+    },
     {
         "title": "In the Likeness of a Human Mind: Dune, AI, and the Separated Mind",
         "url": "https://www.stevehargadon.com/2026/12/in-likeness-of-human-mind-dune-ai-and.html",
