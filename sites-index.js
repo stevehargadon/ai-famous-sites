@@ -3,14 +3,20 @@
  * This file is loaded by all satellite sites to display the cross-linking index
  * Update this file to add/remove sites, and all satellite sites will update automatically
  * 
- * Last updated: 2026-12-19T19:52:29.951Z
- * Total sites: 142
+ * Last updated: 2026-12-19T19:55:15.682Z
+ * Total sites: 143
  */
 (function() {
   'use strict';
   
   // Site registry - automatically generated from AI Famous Dashboard
   const sites = [
+    {
+        "title": "In the Likeness of a Human Mind: Dune, AI, and the Separated Mind",
+        "url": "https://www.stevehargadon.com/2026/12/in-likeness-of-human-mind-dune-ai-and.html",
+        "domain": "duneandai.com",
+        "description": "In the Likeness of a Human Mind: Dune, AI, and the Separated Mind"
+    },
     {
         "title": "AI as Thinking Partner",
         "url": "https://www.stevehargadon.com/2026/12/ai-as-thinking-partner.html",
