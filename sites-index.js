@@ -3,14 +3,20 @@
  * This file is loaded by all satellite sites to display the cross-linking index
  * Update this file to add/remove sites, and all satellite sites will update automatically
  * 
- * Last updated: 2026-12-19T19:58:20.936Z
- * Total sites: 144
+ * Last updated: 2026-12-19T20:00:31.636Z
+ * Total sites: 145
  */
 (function() {
   'use strict';
   
   // Site registry - automatically generated from AI Famous Dashboard
   const sites = [
+    {
+        "title": "AI Breakthroughs That Are Likely (and the Ones That Aren't)",
+        "url": "https://www.stevehargadon.com/2026/12/ai-breakthroughs-that-are-likely-and.html",
+        "domain": "aibreakthroughs.org",
+        "description": "AI Breakthroughs That Are Likely (and the Ones That Aren't)"
+    },
     {
         "title": "When the Mirror Gets a Face: Nora, Emergent Language, and Mass-Customized Persuasion",
         "url": "https://www.stevehargadon.com/2026/12/when-mirror-gets-face-nora-emergent.html",
