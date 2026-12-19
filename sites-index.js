@@ -3,14 +3,20 @@
  * This file is loaded by all satellite sites to display the cross-linking index
  * Update this file to add/remove sites, and all satellite sites will update automatically
  * 
- * Last updated: 2026-12-11T19:06:07.149Z
- * Total sites: 141
+ * Last updated: 2026-12-19T19:52:29.951Z
+ * Total sites: 142
  */
 (function() {
   'use strict';
   
   // Site registry - automatically generated from AI Famous Dashboard
   const sites = [
+    {
+        "title": "AI as Thinking Partner",
+        "url": "https://www.stevehargadon.com/2026/12/ai-as-thinking-partner.html",
+        "domain": "aiasthinkingpartner.com",
+        "description": "AI as Thinking Partner"
+    },
     {
         "title": "Inside Out Versus Outside In: Generative Teaching in the Age of AI",
         "url": "https://www.stevehargadon.com/2026/12/inside-out-versus-outside-in-generative.html",
